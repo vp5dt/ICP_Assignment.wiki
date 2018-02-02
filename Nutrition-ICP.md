@@ -6,6 +6,8 @@
 
 >  LabId : 7-1
 
+> Mail-ID : vp5dt@mail.umkc.edu
+
 >  Professor: YugYung Lee
 
 This ICP is for creating a Web Interface that take product as input and shows calories and total weight of the product and gives us a play button to play the speech combination of item, calories and total weight. 
