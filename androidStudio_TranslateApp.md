@@ -10,6 +10,8 @@
 
 >  Professor: YugYung Lee
 
+GitHub Link: https://github.com/vp5dt/ICP_Assignment/tree/master/ICP_4
+
 This Assignment is about creating android app that contains:-
 
 1. Login Page that Takes Username and Password.
@@ -107,4 +109,7 @@ This Assignment is about creating android app that contains:-
 [2]. https://phraseapp.com/blog/posts/android-how-to-translate-apps-in-android-studio/
 
 
+Technical Partner GitHub Link: https://github.com/sunnyvineethreddy/ASE_ICP4
+
+Technical Partner WIKI Link: https://github.com/sunnyvineethreddy/ASE_ICP4/wiki
  
