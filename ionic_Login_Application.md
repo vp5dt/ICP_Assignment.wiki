@@ -70,6 +70,6 @@ alert("welcome "+x);
 
 [1]. https://ionicframework.com/docs/
 
-Technical Partner Github Link:-https://github.com/sunnyvineethreddy/ASE_ICP5/
+Technical Partner Github Link:-https://github.com/sunnyvineethreddy/ASE_ICP-S/tree/master/ICP6
 
-Techincal Partner Wiki Link:-https://github.com/sunnyvineethreddy/ASE_ICP5/wiki
+Techincal Partner Wiki Link:-https://github.com/sunnyvineethreddy/ASE_ICP-S/wiki
