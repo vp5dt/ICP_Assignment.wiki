@@ -64,3 +64,12 @@ alert("welcome "+x);
 ## Screenshot of Register Page:- 
 
 ![register](https://github.com/vp5dt/ICP_Assignment/blob/master/ICP6/Documentation/bhaveshregister.png)
+
+
+# References:-
+
+[1]. https://ionicframework.com/docs/
+
+Technical Partner Github Link:-https://github.com/sunnyvineethreddy/ASE_ICP5/
+
+Techincal Partner Wiki Link:-https://github.com/sunnyvineethreddy/ASE_ICP5/wiki
