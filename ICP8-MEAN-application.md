@@ -53,6 +53,7 @@ In the above code we are using text input box to take values from the user and s
                             };
 `
 
+Here in the APIMedic API We are passing issue id and getting description of the issue in the json file and printing on the user main screen on clicking the view Description function. We are using this API in out project to extract the disease based on the symptoms on the user entered symptoms.  
 
 
 
