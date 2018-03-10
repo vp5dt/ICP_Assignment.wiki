@@ -10,7 +10,7 @@
 
 >  Professor: YugYung Lee
 
-GitHub Link: https://github.com/vp5dt/ICP_Assignment/tree/master/ICP_4
+GitHub Link: https://github.com/vp5dt/ICP_Assignment/tree/master/ICP4
 
 This Assignment is about creating android app that contains:-
 
