@@ -60,5 +60,9 @@ After insertion the next step is to retrieve data from the mlab account based on
 
 ![search](https://github.com/vp5dt/ICP_Assignment/blob/master/ICP9/Documentation/serachdata.PNG)
 
+Technical partner wiki link : https://github.com/sunnyvineethreddy/ASE_ICP-S/wiki/ICP-9
+
+Technical partner github link : https://github.com/sunnyvineethreddy/ASE_ICP-S/tree/master/ICP9
+
 
 
