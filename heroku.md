@@ -77,3 +77,8 @@ Now finally, we have open our application. we have to go to out account and clic
 Here we have to use the web services required for our application. We are using Google maps API. First we are taking location from the chrome. Based on the current location we are placing map markers on the locations where the pharmacy stores are present. 
 
 ![webservice](https://github.com/vp5dt/ICP_Assignment/blob/master/ICP10/Documentation/webservice.PNG)
+
+
+Technical Partner wiki link : https://github.com/sunnyvineethreddy/ASE_ICP-S/wiki/ICP-10
+
+Technical Partnet Github link :https://github.com/sunnyvineethreddy/ASE_ICP-S/tree/master/ICP10
